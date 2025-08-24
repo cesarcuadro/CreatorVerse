@@ -4,7 +4,7 @@ export default function EditCreator() {
     const { id } = useParams();
     return (
         <div>
-            <h2>Edit Creator</h2>
+            <h2>Edit Creator { id }</h2>
         </div>
     )
 }
